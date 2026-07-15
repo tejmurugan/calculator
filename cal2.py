@@ -25,6 +25,9 @@ elif choice == "4":
         print("Result =", num1 / num2)
     else:
         print("Error: Division by zero is not allowed.")
+        
+        
+        printf("modified");
 
 else:
     print("Invalid choice!")
